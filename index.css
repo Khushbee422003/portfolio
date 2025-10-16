@@ -1,0 +1,219 @@
+/* === RESET & GLOBAL === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f7f9fb;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* === NAVBAR === */
+header {
+    background: linear-gradient(90deg, #0072ff, #00c6ff);
+    padding: 15px 40px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 1.6em;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffeb3b;
+}
+
+/* === MENU TOGGLE (FOR MOBILE) === */
+.menu-toggle {
+    display: none;
+    color: white;
+    font-size: 1.8em;
+    cursor: pointer;
+}
+
+/* === HOME SECTION === */
+.home {
+    height: 100vh;
+    background: linear-gradient(to right, #0072ff, #00c6ff);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    padding-top: 100px;
+}
+
+.home h2 span {
+    color: #ffeb3b;
+}
+
+.btn {
+    background: #ffeb3b;
+    color: #333;
+    padding: 10px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 20px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* === SECTION STYLES === */
+section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.about, .skills, .projects, .contact {
+    background: white;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 1000px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #0072ff;
+    margin-bottom: 20px;
+}
+
+/* === SKILLS === */
+.skill-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skill {
+    background: #00c6ff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #0072ff;
+}
+
+/* === PROJECTS === */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.project-card {
+    background: #e3f2fd;
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    background: #bbdefb;
+    transform: scale(1.05);
+}
+
+/* === CONTACT FORM === */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 100%;
+}
+
+button {
+    background: #0072ff;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00c6ff;
+}
+
+/* === FOOTER === */
+footer {
+    background: #0072ff;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #0072ff;
+        flex-direction: column;
+        align-items: center;
+        display: none;
+        padding: 20px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
